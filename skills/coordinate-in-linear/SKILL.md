@@ -14,7 +14,11 @@ fresh every session. Issues may live in Linear or in the repository's own tracke
    say so once and carry on without the rules document. Never invent issue state.
 2. **Find the context document.** If the repository's AGENTS.md, CLAUDE.md, or rules
    file names a Linear document (by title or URL), use that one. Otherwise use the
-   document titled **"Agent Shared Context"**.
+   document titled **"Agent Shared Context"** on the workspace home (with Linear MCP,
+   `list_documents` with `workspace: true`). If the workspace home has none, use the
+   one on the issue's team home (or, for an issue outside Linear, the only team home
+   that has one). Ignore personal documents: they are private and
+   other agents cannot rely on them.
 3. **Read it and follow it.** Open its pages when they matter to what you are doing.
    It overrides this skill, AGENTS.md, rules files, and your habits. It says where
    issues live.
@@ -24,10 +28,10 @@ fresh every session. Issues may live in Linear or in the repository's own tracke
      `list_comments` and read all pages.
    - GitHub: `gh issue view <number> --comments`. GitLab: `glab issue view <number>
      --comments`. Otherwise, the tracker's own CLI or API.
-5. **Read narrower context if it exists.** A team or project can have its own
-   context document: one linked from the workspace document or the issue, or a
-   document named "Agent Shared Context" inside the issue's Linear project. Where it
-   conflicts with the workspace document, the narrower one wins.
+5. **Read narrower context if it exists:** a context document on the issue's team
+   home or in its project (titled "Agent Shared Context"), or one linked from the
+   workspace document or the issue. Where it conflicts with the workspace document,
+   the narrower one wins.
 
 **No context document, or asked to set one up or rebuild it?** Follow
 `references/starter.md`. If nobody asked, first say that none exists and offer to

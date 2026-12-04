@@ -17,7 +17,8 @@ Works with Claude Code, Codex, Cursor, and any client that supports Agent Plugin
 **The plugin only points. The rules live in Linear.**
 
 - The plugin's one skill tells the agent to read a Linear document ("Agent Shared
-  Context" by default) and follow it, then read the issue it is working on.
+  Context" on the workspace home by default) and follow it, then read the issue it is
+  working on.
 - You write the rules in that document. Change them in Linear and every agent in every
   repository follows the new version in its next session; nothing to redistribute.
 - Keep hard rules few. For the rest, write the intent and let agents choose how.
@@ -54,8 +55,9 @@ Beyond the workspace document:
 
 - **Per-repository document.** Name another document's title or URL in a
   repository's AGENTS.md, and agents there read that one instead.
-- **Per-team or per-project rules.** A team or project can have its own context
-  document that states only what differs. It wins where the two conflict.
+- **Per-team or per-project rules.** A team home or a project can have its own
+  "Agent Shared Context" that states only what differs. It wins where the two
+  conflict. Personal documents are never used: they are private by default.
 - **Per-repository issue tracker.** A repository's AGENTS.md can say where its issues
   live.
 - **Any Linear access.** Linear MCP is the usual route; a Linear CLI or API works too.

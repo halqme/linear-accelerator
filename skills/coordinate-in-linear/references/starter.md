@@ -9,7 +9,8 @@ goes in. Nothing is created until they say yes.
 Before asking anything, find out what is already there, so the questions are concrete:
 
 * Existing context documents (search for "Agent Shared Context" and for titles like
-  "agents", "AI", "conventions"), and their pages.
+  "agents", "AI", "conventions") on the workspace home, team homes, and projects, and
+  their pages. Note which home each is on.
 * Teams, projects, issue statuses, and labels — reuse them instead of creating twins.
 * Whether the repositories involved use their own issue tracker (GitHub Issues,
   GitLab issues, …).
@@ -19,9 +20,10 @@ Before asking anything, find out what is already there, so the questions are con
 Ask these together, each with the default and a one-line reason. Skip what the
 person has already answered.
 
-1. **Where should the document live?** Default: at the workspace level, titled
-   "Agent Shared Context". A team's documents are fine for a single-team workspace.
-   If the title differs, every repository's AGENTS.md must name it.
+1. **Where should the document live?** Default: the workspace home, titled "Agent
+   Shared Context", so everyone and every agent can find it. A team home also works
+   when only one team uses agents. Never a personal document: it is private by
+   default. If the title differs, every repository's AGENTS.md must name it.
 2. **Where do issues live?** Default: all in Linear. Alternatives: all in each
    repository's own tracker; or repository-local work in the repository's tracker and
    larger work (spanning repositories, planned across weeks, part of a Linear project)
@@ -42,15 +44,18 @@ person has already answered.
 
 When rebuilding, also ask whether to rewrite the existing documents in place
 (default: yes; links to them keep working) or archive them and start new ones. A
-rewritten document keeps its old content in its history, so start the decision log
-fresh with one line that says what changed.
+rewritten document keeps its old content in its version history, so start the
+decision log fresh with one line that says what changed. If the existing document is
+on a team home but should be on the workspace home (or the other way round), offer to
+move it; its link keeps working.
 
 ## 3. Create
 
 Show a short summary of what you will create or change, and go ahead on a yes.
 
-* The document from the template below, with only the chosen rules and sections,
-  angle-bracket parts replaced, and template notes in *italics* removed.
+* The document from the template below, on the chosen home, with only the chosen
+  rules and sections, angle-bracket parts replaced, and template notes in *italics*
+  removed.
 * The chosen pages, as pages under the document.
 * Labels only for chosen rules, in every tracker that is used: `needs-decision`;
   for *One agent per issue*, a single-select label group `agent` in Linear (one
@@ -63,8 +68,8 @@ Show a short summary of what you will create or change, and go ahead on a yes.
 After that, the document is the only place to change the rules.
 
 For a team or project that needs different rules, create a narrower context document
-in that project (or link one from the workspace document) that states only what
-differs. It overrides the workspace document where they conflict.
+titled "Agent Shared Context" on that team's home or in that project, stating only
+what differs, and list it under *Narrower context* in the workspace document. It overrides the workspace document where they conflict.
 
 ---
 
@@ -138,6 +143,11 @@ Use these to decide everything the rules do not cover.
 
 <Language for text people read (issue descriptions, decision requests, summaries)>.
 <Language for everything else (labels, handoffs, these documents)>.
+
+### Narrower context
+
+*List team homes or projects that have their own "Agent Shared Context", or delete
+this section.*
 
 ### Pages
 

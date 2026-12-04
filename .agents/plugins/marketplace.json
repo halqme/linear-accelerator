@@ -1,0 +1,12 @@
+{
+  "name": "halqme-linear-accelerator",
+  "interface": { "displayName": "halqme: Linear Accelerator" },
+  "plugins": [
+    {
+      "name": "linear-accelerator",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_USE" },
+      "category": "Productivity"
+    }
+  ]
+}

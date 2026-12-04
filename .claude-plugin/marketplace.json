@@ -1,0 +1,16 @@
+{
+  "name": "halqme-linear-accelerator",
+  "owner": {
+    "name": "halqme"
+  },
+  "metadata": {
+    "description": "Linear-centered coordination for agent teams"
+  },
+  "plugins": [
+    {
+      "name": "linear-accelerator",
+      "source": "./",
+      "description": "Linear as the single source of truth for agents and humans. A thin pointer: the rules live in Linear documents that the team keeps current."
+    }
+  ]
+}

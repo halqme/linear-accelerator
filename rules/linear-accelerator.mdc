@@ -1,0 +1,9 @@
+---
+description: Linear holds the rules; the issue holds the state of work
+alwaysApply: true
+---
+
+When Linear tools are available, use the `coordinate-in-linear` skill: at the start of
+the session, read the Linear context document (the one AGENTS.md names, or "Agent
+Shared Context") and follow it. Plans, decisions, progress, and handoffs go on the
+issue (Linear or the repository's tracker, as the rules say), not in this repository.

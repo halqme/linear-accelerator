@@ -163,21 +163,28 @@ Newest first. One line per decision, with the issue it came from.
 
 ## Template page: Where things live
 
-The repository describes the code. The issue describes the work. Linear documents
-hold what outlives any one issue.
+The repository holds the code. The issue describes the work. Linear documents hold
+what outlives any one issue.
 
 * Will it be stale or "history" once the work is merged? → The issue.
-* Is it knowledge that several issues or repositories need (a spec, a convention)?
-  → A Linear document.
-* Is it true of the code as it is now? → Repository, in the same commit as the code.
+* Is it code (something the build, type checker, or tests read, or a doc comment
+  stating an interface's contract)? → Repository, in the same commit as the code.
+* Is it tied to a released version (a changelog entry)? → CHANGELOG.md or the
+  release (GitHub Releases).
+* Anything else that should outlive the issue (setup, release steps, how things fit
+  together, specs, conventions)? → A Linear document.
+* Before writing prose anywhere, try to make it a type, test, lint, or script.
+* Beyond code, the repository holds only the README (its face: what it is, how to
+  install it, where to go next; not a design doc or a manual), the changelog, and
+  the agent rules files below.
 * No issue, no branch: create the issue first and name the branch from it (Linear's
   branch name; `gh issue develop <number>` on GitHub), so the tracker links itself.
 * Commit message: what changed + issue ID. Reasoning and rejected options → issue.
 * PR description: issue link + what a reviewer needs. No plan, no history.
 * No PLAN.md / TODO.md / NOTES.md / decision records in the repository. TODOs in code
   name their issue: `TODO(ABC-123)` or `TODO(#123)`.
-* AGENTS.md / CLAUDE.md / rules files: build and test commands, code conventions, the
-  pointer to this document, and where the repository's issues live if it differs.
+* AGENTS.md / CLAUDE.md / rules files: only the pointer to this document, and where
+  the repository's issues live if it differs.
 
 If you find work state in the repository (a plan file, a decision written into a
 README), move it to the issue and leave the repository describing the code.
